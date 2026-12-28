@@ -1,0 +1,59 @@
+{
+ "people": {
+  "walk": {
+   "frames": [
+    "walk1",
+    "idle",
+    "walk2",
+    "idle"
+   ],
+   "fps": 8
+  },
+  "fling": {
+   "frames": [
+    "fly",
+    "tum1",
+    "tum2",
+    "tum3"
+   ],
+   "fps": 14,
+   "spin": true
+  },
+  "land": {
+   "frames": [
+    "land",
+    "idle"
+   ],
+   "ms": 160
+  },
+  "tint": [
+   "coral",
+   "mint",
+   "sun",
+   "violet",
+   "sky",
+   "cream"
+  ]
+ },
+ "ui": {
+  "press": {
+   "scale": 0.96,
+   "ms": 80
+  },
+  "counter_pop": {
+   "scale": 1.18,
+   "ms": 140
+  },
+  "popup_rise_px": 40,
+  "popup_ms": 800,
+  "reward_burst": {
+   "count": 14,
+   "ms": 600
+  }
+ },
+ "door": {
+  "dial_radius_px": 150,
+  "dial_fade_ms": 300,
+  "vibrate_each_quarter_turn_ms": 8
+ }
+}
