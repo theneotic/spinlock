@@ -37,7 +37,7 @@
 
 ---
 
-## 📸 Showcase
+## `01` Showcase
 
 <div align="center" id="showcase">
 
@@ -49,7 +49,7 @@
 
 ---
 
-## ✨ Features
+## `02` Features
 
 <div align="center" id="features">
 
@@ -142,7 +142,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## `03` Tech Stack
 
 | Layer | Technology |
 | --- | --- |
@@ -155,7 +155,9 @@
 
 ---
 
-## 🚀 Getting Started
+<a id="getting-started"></a>
+
+## `04` Getting Started
 
 ```bash
 # 1. Clone the repository
@@ -180,7 +182,9 @@ pnpm run dev
 
 ---
 
-## 📁 Architecture
+<a id="architecture"></a>
+
+## `05` Architecture
 
 ```text
 spinlock/
@@ -215,7 +219,9 @@ spinlock/
 
 ---
 
-## 🗺️ Roadmap
+<a id="roadmap"></a>
+
+## `06` Roadmap
 
 - [x] Rigid-body revolving door physics & crowd coupling
 - [x] Instanced 3D humanoid crowd with VIP runners & tangential flings
@@ -227,6 +233,8 @@ spinlock/
 
 ---
 
-## 📄 License
+<a id="license"></a>
+
+## `07` License
 
 Private &copy; [theneotic](https://github.com/theneotic).
