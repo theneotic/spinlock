@@ -41,17 +41,9 @@
 
 <div align="center" id="showcase">
 
-> [!IMPORTANT]
-> Drop your gameplay screenshots into `docs/screenshots/` as `screenshot_1.png`, `screenshot_2.png`, `screenshot_3.png`, etc., and uncomment the grid below to display them in the README.
-
-<!--
 <img src="docs/screenshots/screenshot_1.png" alt="Gameplay Overview" width="30%" />
-<img src="docs/screenshots/screenshot_2.png" alt="Upgrades & Bottom Dock" width="30%" />
-<img src="docs/screenshots/screenshot_3.png" alt="World Map & Cities" width="30%" />
-<img src="docs/screenshots/screenshot_4.png" alt="Balloon Offer" width="30%" />
-<img src="docs/screenshots/screenshot_5.png" alt="High-Speed Spin" width="30%" />
-<img src="docs/screenshots/screenshot_6.png" alt="Level Complete" width="30%" />
--->
+<img src="docs/screenshots/screenshot_2.png" alt="Upgrades Modal" width="30%" />
+<img src="docs/screenshots/screenshot_3.png" alt="City Map & Landmarks" width="30%" />
 
 </div>
 
@@ -229,7 +221,7 @@ spinlock/
 - [x] Instanced 3D humanoid crowd with VIP runners & tangential flings
 - [x] 6 diorama themes, Scoop blades, animated city bus & 240 city slots
 - [x] Free map panning, smooth zoom & matte Web Audio overhaul
-- [ ] Add live gameplay screenshots to `docs/screenshots/`
+- [x] Add live gameplay screenshots to `docs/screenshots/`
 - [ ] Sculpted `.glb` 3D assets (characters, landmarks, vehicles)
 - [ ] Native Android / **Godot 4** port
 
